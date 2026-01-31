@@ -1,0 +1,11 @@
+# Normalize line endings
+* text=auto eol=lf
+
+# Ensure these are always treated as text
+*.h text
+*.cpp text
+*.ino text
+*.md text
+*.json text
+*.txt text
+*.properties text

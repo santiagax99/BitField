@@ -1,0 +1,25 @@
+# Syntax coloring for BitField library
+
+# Datatypes (KEYWORD1)
+BitField	KEYWORD1
+BitFieldDef	KEYWORD1
+
+# Methods and Functions (KEYWORD2)
+get	KEYWORD2
+getSigned	KEYWORD2
+getBool	KEYWORD2
+set	KEYWORD2
+setBool	KEYWORD2
+getU16BE	KEYWORD2
+getU16LE	KEYWORD2
+getU32BE	KEYWORD2
+getU32LE	KEYWORD2
+setU16BE	KEYWORD2
+setU16LE	KEYWORD2
+setU32BE	KEYWORD2
+setU32LE	KEYWORD2
+
+# Struct members (KEYWORD2)
+startByte	KEYWORD2
+startBit	KEYWORD2
+bitLength	KEYWORD2

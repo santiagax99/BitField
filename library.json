@@ -1,0 +1,29 @@
+{
+    "name": "BitField",
+    "version": "1.0.0",
+    "description": "Bit field extraction and insertion for CAN/automotive protocols. Supports GMLAN/Motorola MSB bit ordering, signed/unsigned values up to 64 bits.",
+    "keywords": [
+        "can",
+        "canbus",
+        "automotive",
+        "bitfield",
+        "gmlan",
+        "j1939",
+        "protocol"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/santiagax99/BitField.git"
+    },
+    "authors": [
+        {
+            "name": "santiagax99",
+            "url": "https://github.com/santiagax99"
+        }
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/santiagax99/BitField",
+    "frameworks": "*",
+    "platforms": "*",
+    "headers": "BitField.h"
+}
